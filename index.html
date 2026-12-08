@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Kaleido Launcher</title>
+  <style>
+    :root {
+      --bg: #070912;
+      --surface: #0e1322;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --code-bg: rgba(255, 255, 255, 0.08);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #b45309;
+        --accent-soft: rgba(180, 83, 9, 0.08);
+        --code-bg: #f1f5f9;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .summary {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      padding: 1rem 1.1rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1.25rem 0 2rem;
+    }
+
+    section {
+      margin-top: 1.75rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin: 0 0 0.75rem;
+      color: var(--text);
+    }
+
+    ul, ol {
+      padding-left: 1.35rem;
+      margin: 0.5rem 0 0;
+    }
+
+    li {
+      margin-bottom: 0.65rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.87em;
+      background: var(--code-bg);
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 1.35rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Kaleido Launcher</span>
+      <h1>Privacy Policy for Kaleido</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> December 8, 2026 &nbsp;|&nbsp;
+        <strong>Last Updated:</strong> December 8, 2026 &nbsp;|&nbsp;
+        <strong>Package:</strong> <code>com.kaleido.launcher</code>
+      </p>
+    </header>
+
+    <p class="summary">
+      Kaleido ("the App") is an offline-first Android home-screen launcher. Your privacy is fundamental to how Kaleido is engineered:
+      <strong>the App does not collect, sell, rent, share, or transmit your personal data to external servers.</strong>
+    </p>
+
+    <section>
+      <h2>1. Zero Network Collection &amp; No Third-Party Trackers</h2>
+      <ul>
+        <li><strong>No Internet Permission:</strong> Kaleido does <strong>not</strong> request the Android <code>INTERNET</code> permission in <code>AndroidManifest.xml</code>, and sets <code>android:usesCleartextTraffic="false"</code>.</li>
+        <li><strong>No Analytics, Ads, or Telemetry:</strong> The App contains <strong>zero</strong> third-party advertising networks, analytics SDKs, crash-reporting services, tracking pixels, or telemetry beacons.</li>
+        <li><strong>Bundled Offline Assets:</strong> All fonts, icons, audio chimes, and visual shaders run locally on your device without making network requests.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Permissions &amp; On-Device System Access</h2>
+      <p>Any system capability accessed by Kaleido is processed strictly on your device to provide launcher functionality:</p>
+      <ul>
+        <li>
+          <strong>Installed Launchable Apps (<code>&lt;queries&gt;</code> for <code>ACTION_MAIN</code> + <code>CATEGORY_LAUNCHER</code> / <code>CATEGORY_INFO</code>):</strong>
+          Used solely on-device to display your installed applications across mandala clusters, the All Apps drawer, and Command Core search, and to update the list when apps are installed, updated, or uninstalled. Kaleido does <strong>not</strong> request <code>QUERY_ALL_PACKAGES</code>. Your app list never leaves your device.
+        </li>
+        <li>
+          <strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code> — Optional):</strong>
+          Disabled by default and only active if you explicitly enable <em>Kaleido Notification Gems</em> in Android Settings. When enabled, it is used strictly to show unread notification badge counts and latest notification previews on home-screen petals. Notification data is held only in volatile memory (<code>StateFlow</code>), is never written to disk, and is never transmitted off-device. You may revoke this access at any time in Android Settings.
+        </li>
+        <li>
+          <strong>App Usage Access (Optional — Mindful Usage Guard):</strong>
+          Kaleido does not declare <code>PACKAGE_USAGE_STATS</code> in its manifest. If you have separately permitted Usage Access in Android Settings, the optional Mindful Usage Guard feature checks today's foreground duration (<code>UsageStatsManager</code>) on-device solely to display a mindful reminder before opening guarded apps. Usage data is never stored or shared.
+        </li>
+        <li>
+          <strong>Motion Sensors (Gravity / Accelerometer):</strong>
+          Read strictly in memory in real time to drive optical glass tilt and parallax effects. Sensor readings are never recorded, stored, or transmitted.
+        </li>
+        <li>
+          <strong>Wallpaper Colors &amp; Battery Level:</strong>
+          Read locally on-device to adjust background scrim contrast when Live Wallpaper Pass-Through is enabled and to display battery percentage in Command Core.
+        </li>
+        <li>
+          <strong>Vibration (<code>VIBRATE</code>):</strong>
+          Used strictly for local tactile haptic feedback when rotating the dial ring or interacting with launcher controls.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Local Storage, System Backups &amp; Manual Export</h2>
+      <ul>
+        <li>
+          <strong>On-Device Storage:</strong> Your layout assignments, theme/studio settings, custom categories, hidden or renamed app labels, and Command Core quick notes are stored locally on your device in private Android <code>SharedPreferences</code> (<code>Context.MODE_PRIVATE</code>).
+        </li>
+        <li>
+          <strong>Android Auto Backup &amp; Device Transfer:</strong> Android system backup (<code>android:allowBackup="true"</code>) and device-to-device transfer rules cover Kaleido's local <code>SharedPreferences</code>. If you enable Android Backup in your device settings, Android OS may back up those local preferences to your personal Google account under Google's standard Android backup controls.
+        </li>
+        <li>
+          <strong>Manual Setup Backup Export (<code>.kaleido</code>):</strong> When you explicitly choose to export/share a <code>.kaleido</code> setup backup, Kaleido creates a JSON snapshot of your visual and layout configuration (such as geometry, glass style, icon style, font, spectrum mood, chime profile, and layout preferences—containing no personal identifiers) and opens Android's system share sheet so you control where it is saved or sent.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>Because Kaleido operates no external servers and collects no off-device data, all app preferences and quick notes remain entirely under your control on your device. You can delete all locally stored Kaleido data at any time by:</p>
+      <ol>
+        <li>Going to <strong>Android Settings &rarr; Apps &rarr; Kaleido &rarr; Storage &rarr; Clear data</strong>, or</li>
+        <li>Uninstalling the App (and, if desired, removing backed-up app data from your Google Drive device backup settings).</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>5. Children's Privacy</h2>
+      <p>Kaleido does not collect personal information from anyone, including children under the age of 13 (or the applicable age of digital consent in your jurisdiction, including under COPPA and GDPR-K).</p>
+    </section>
+
+    <section>
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>If we update this Privacy Policy, we will post the revised version at this URL with an updated "Last Updated" date.</p>
+    </section>
+
+    <section>
+      <h2>7. Contact</h2>
+      <p>If you have any questions or requests regarding this Privacy Policy or Kaleido's privacy practices, please contact the developer:</p>
+      <ul>
+        <li><strong>App / Developer:</strong> Kaleido Launcher (<code>com.kaleido.launcher</code>)</li>
+        <li><strong>Email:</strong> <a href="mailto:rskpindwara@gmail.com">rskpindwara@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Kaleido Launcher (<code>com.kaleido.launcher</code>) &mdash; 100% Offline, Zero Telemetry.
+    </footer>
+  </main>
+</body>
+</html>
